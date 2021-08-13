@@ -1,0 +1,26 @@
+Welcome to the slim-select wiki!
+
+屬性
+            select: selectElement,
+            isAjax: (info.ajax ? true : false),
+            showSearch: info.showSearch,
+            searchPlaceholder: info.searchPlaceholder,
+            searchText: info.searchText,
+            searchingText: info.searchingText,
+            searchFocus: info.searchFocus,
+            searchHighlight: info.searchHighlight,
+            searchFilter: info.searchFilter,
+            closeOnSelect: info.closeOnSelect,
+            showContent: info.showContent,
+            placeholderText: info.placeholder,
+            allowDeselect: info.allowDeselect,
+            allowDeselectOption: info.allowDeselectOption,
+            hideSelectedOption: info.hideSelectedOption,
+            deselectLabel: info.deselectLabel,
+            isEnabled: info.isEnabled,
+            valuesUseText: info.valuesUseText,
+            showOptionTooltips: info.showOptionTooltips,
+            selectByGroup: info.selectByGroup,
+            limit: info.limit,
+            timeoutDelay: info.timeoutDelay,
+            addToBody: info.addToBody
